@@ -1,0 +1,9 @@
+# Instrument v1.2 frozen 2026-11-18T11:27:50,604422392+00:00
+# v1.1->v1.2: Dockerfile them iptables + compose cap_add NET_ADMIN -> firewall-drop chan that
+297fbc15a13996b12c3af44708266f33c2702075d966121f9cc8612a3325560f  wazuh/config/wazuh_cluster/rules/cve-2023-46604.xml
+08e6ff2bb61a1cbbc4b9803ca4d92441dd591e5541d8372ba48a7887834ed7d3  wazuh/config/wazuh_cluster/decoders/cve-2023-46604.xml
+46de56ba2513b54c02e85bdd58dfe1088db13ee5f483076bca82e04d548c9834  CVE-2023-46604/lab-watch.sh
+d03e43eaba6e643040cf075a8e2dc77032080a1d6476d5a4f6dd1c97c15e796d  CVE-2023-46604/agent.conf.hardened
+317ca38144c788b82613c375c16301595697e714369fc276ab64efa99c78465e  CVE-2023-46604/Dockerfile
+bc0282c0a891a5894eb732f73711827b4f6ac09ace6fa0f42a0f9d78f29cc0fe  CVE-2023-46604/entrypoint.sh
+5e6edc1fc266554265f9f06d763ec9348fb608b5b775c70bba7b40d659a94245  CVE-2023-46604/compose.h1.yml
